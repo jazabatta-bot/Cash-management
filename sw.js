@@ -1,4 +1,4 @@
-const CACHE = 'cash-management-v1';
+const CACHE = 'cash-management-v2';
 const HOME = new URL('./index.html', self.location.href).href;
 
 self.addEventListener('install', event => {
